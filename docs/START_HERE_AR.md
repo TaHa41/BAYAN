@@ -4,7 +4,7 @@
 
 <!-- BAYAN_LIVE_STATUS_START -->
 ## الحالة الحية (تُحدَّث آليًا بعد كل نشر — لا تعدّلها يدويًا)
-- آخر تحديث: 2026-11-29T07:17:54.072Z
+- آخر تحديث: 2026-11-29T20:26:55.695Z
 - V2_BUILD في الشيفرة: `2026-11-25.3`
 - آخر نشر: failure للكوميت `6bc88f18` (https://github.com/TaHa41/BAYAN/actions/runs/45966529721)
 - نتائج الـjobs: deploy=success، verify-production=failure
@@ -30,6 +30,7 @@
   - `/news`: حالة 200، 293/35، كاش HIT، مُرسِم v2
   - `/politics`: حالة 200، 237/16، كاش HIT، مُرسِم v2
 - آخر الـcommits على main:
+  - 29aa91c 2026-11-29 docs: automatically refresh live status
   - 96daaea 2026-11-28 docs: automatically refresh live status
   - e5b1d82 2026-11-28 docs: automatically refresh live status
   - 612f354 2026-11-27 docs: automatically refresh live status
@@ -39,7 +40,6 @@
   - c128bc7 2026-11-27 AI quota governor: meter Workers AI neurons (70% background / 92% visitors), cost-aware model order, real reset
   - e01e0d6 2026-11-27 docs: automatically refresh live status
   - b41d89b 2026-11-26 docs: automatically refresh live status
-  - f8c8b6c 2026-11-26 docs: automatically refresh live status
 <!-- BAYAN_LIVE_STATUS_END -->
 
 ## الملخص التنفيذي الراهن (21 نوفمبر 2026) — اقرأه بعد «الحالة الحية»
