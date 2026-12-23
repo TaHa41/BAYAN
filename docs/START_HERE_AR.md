@@ -4,7 +4,7 @@
 
 <!-- BAYAN_LIVE_STATUS_START -->
 ## الحالة الحية (تُحدَّث آليًا بعد كل نشر — لا تعدّلها يدويًا)
-- آخر تحديث: 2026-12-23T13:38:38.758Z
+- آخر تحديث: 2026-12-23T22:52:06.750Z
 - V2_BUILD في الشيفرة: `2026-11-25.3`
 - آخر نشر: failure للكوميت `6bc88f18` (https://github.com/TaHa41/BAYAN/actions/runs/45966529721)
 - نتائج الـjobs: deploy=success، verify-production=failure
@@ -30,6 +30,7 @@
   - `/news`: حالة 200، 293/35، كاش HIT، مُرسِم v2
   - `/politics`: حالة 200، 237/16، كاش HIT، مُرسِم v2
 - آخر الـcommits على main:
+  - 95d7148 2026-12-23 docs: automatically refresh live status
   - be71272 2026-12-23 docs: automatically refresh live status
   - 7274b9d 2026-12-22 docs: automatically refresh live status
   - d36ad5b 2026-12-22 docs: automatically refresh live status
@@ -39,7 +40,6 @@
   - d9db3ce 2026-12-20 docs: automatically refresh live status
   - 4f30839 2026-12-20 docs: automatically refresh live status
   - bfa67f7 2026-12-20 docs: automatically refresh live status
-  - 47c1459 2026-12-20 docs: automatically refresh live status
 <!-- BAYAN_LIVE_STATUS_END -->
 
 ## الملخص التنفيذي الراهن (21 نوفمبر 2026) — اقرأه بعد «الحالة الحية»
